@@ -1,1 +1,1 @@
-Welcome to the emby-plus-wiki wiki!
+新版本已经转移到：https://github.com/yy306525121/movie-plus-wiki
